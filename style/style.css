@@ -1,5 +1,5 @@
 * {
-  max-width: 1520px;
+  max-width: 1600px;
   margin: 0 auto;
   padding: 0;
 }
@@ -30,6 +30,7 @@ nav {
   justify-content: space-between;
   gap: 32px;
   color: white;
+  margin-bottom: 10px;
 }
 
 .list {
@@ -52,37 +53,102 @@ nav {
 
 /* banner section start */
 
+.content {
+  /* background-image: url("../assets/hero-bg.png"); */
+  /* background: no-repeat; */
+  height: 200px;
+  max-width: 100%;
+}
 
-.banner-container {
+.image {
+  position: relative;
+}
+
+.img-1 {
+  position: absolute;
+  top: 50%;
+  left: 40%;
+  right: 40%;
+}
+
+/* banner section end */
+
+/* about section start */
+
+.card-section {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.about-container {
+  background-color: #1a0b2e;
+}
+.content-1 {
+  /* width: 1200px; */
+  justify-content: center;
+  text-align: center;
+}
+
+.content-1 h2 {
+  font-size: 48px;
+  margin-bottom: 16px;
+  color: white;
+}
+
+.content-1 p {
+  line-height: 3;
+  font-size: 16px;
+  text-align: center;
+  margin-bottom: 100px;
+  color: white;
+}
+
+.card-section {
+  margin-top: 80px;
+}
+.card h3 {
+  font-size: 48px;
+  color: #00ff88;
+}
+
+.card p {
+  font-size: 16px;
+  line-height: 2;
+  color: #00ff88;
+}
+
+/* about section end */
+
+/* choose section start */
+.choose-container {
+  background-color: #230e3d;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+}
+.choose-content h3 {
+  font-size: 48px;
+  color: white;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+}
+.span {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+}
+.premium {
+  background-color: rgba(53, 17, 101, 0.4);
+  
+  /* width: 380px; */
+}
+
+.interview {
+  
+}
+
+.Mobile {
+  background-color: rgba(53, 17, 101, 0.4);
   border: 2px solid red;
-}
-
-.img-2 {
-  position: absolute;
-  bottom: 150px;
-  left: 600px;
-}
-
-.img-3 {
-  position: absolute;
-  bottom: 250px;
-  left: 718px;
-}
-
-.second-button {
-  padding: 8px 16px;
-  border-radius: 40px;
-  background-color: #00ff88;
-  border: none;
-  position: absolute;
-  left: 850px;
-  bottom: 450px;
-  font-size: 18px;
-  font-weight: 500;
-}
-
-.text-content{
-    text-align: center;
 }
 
 /* --------- responsibe ------------*/
@@ -106,7 +172,30 @@ nav {
     width: 100%;
   }
 
-  .img-2{
-    
+  .img-2 {
+  }
+
+  /* about section start */
+
+  .content-1 {
+    justify-content: center;
+    text-align: center;
+  }
+
+  .content-1 h2 {
+    font-size: 30px;
+  }
+  .content-1 p {
+    font-size: 16px;
+    margin-bottom: 51px;
+  }
+  .card-section {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    margin-bottom: 10px;
+  }
+
+  .card p {
+    margin-bottom: 16px;
   }
 }
